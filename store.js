@@ -1,5 +1,5 @@
 window.STORE={id:'ecer',name:'ECER Andijon',word:'ECER',ref:'E',server:null,dbPrefix:'ec',demoSizes:true,
-facts:{tg:'Donyor_017',tel:'+998995150100',telShow:'+998 99 515 01 00',open:'09:00',close:'00:00',
+facts:{tg:'Donyor_017',ig:'ecer_andijon',tel:'+998995150100',telShow:'+998 99 515 01 00',tel2:'+998999180017',tel2Show:'+998 99 918 00 17',open:'09:00',close:'00:00',
  addr:{uz:"Andijon shahri, 2-mikrorayon. Mo'ljal: Oq laylak tepasida",ru:'Андижан, 2-й микрорайон. Ориентир: выше «Ок лайлак»'},
  place:{uz:"Andijondagi do'kon",ru:'Магазин в Андижане'},
  delivery:{short:{uz:"O'zbekiston bo'ylab yetkazib beramiz",ru:'Доставка по всему Узбекистану'},note:{uz:"O'zbekiston bo'ylab yetkazib beramiz. Narxi va muddatini do'kon tasdiqlaydi.",ru:'Доставка по всему Узбекистану. Стоимость и срок подтвердит магазин.'}}},
