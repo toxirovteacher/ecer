@@ -1,4 +1,4 @@
-window.STORE={id:'ecer',name:'ECER Andijon',word:'ECER',ref:'E',server:null,dbPrefix:'ec',demoSizes:true,
+window.STORE={id:'ecer',name:'ECER Andijon',word:'ECER',ref:'E',server:{u:"https://tykflgxejfptzwlyumgk.supabase.co",k:"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InR5a2ZsZ3hlamZwdHp3bHl1bWdrIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU4NzYwNTMsImV4cCI6MjExMTQ1MjA1M30.HN2Camrcl1kIKAot174CHO6dwMDqLAe6YaTB8EDcKDs",p:'ec'},dbPrefix:'ec',demoSizes:true,
 facts:{tg:'Donyor_017',ig:'ecer_andijon',tel:'+998995150100',telShow:'+998 99 515 01 00',tel2:'+998999180017',tel2Show:'+998 99 918 00 17',open:'09:00',close:'00:00',
  addr:{uz:"Andijon shahri, 2-mikrorayon. Mo'ljal: Oq laylak tepasida",ru:'Андижан, 2-й микрорайон. Ориентир: выше «Ок лайлак»'},
  place:{uz:"Andijondagi do'kon",ru:'Магазин в Андижане'},
